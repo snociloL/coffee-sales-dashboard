@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temp / lock files
+~$*
+*.tmp
+
+# Power BI temp
+*.pbix.tmp
+
+# Editor
+.vscode/
+.idea/
